@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DCD425-31D9-8981-5A96-77D20ACEB9BB}|Practice_03\\Practice_03.csproj|c:\\users\\hp\\desktop\\project\\practice_03\\practice_03\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DCD425-31D9-8981-5A96-77D20ACEB9BB}|Practice_03\\Practice_03.csproj|solutionrelative:practice_03\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DCD425-31D9-8981-5A96-77D20ACEB9BB}|Practice_03\\Practice_03.csproj|c:\\users\\hp\\desktop\\project\\practice_03\\practice_03\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B0DCD425-31D9-8981-5A96-77D20ACEB9BB}|Practice_03\\Practice_03.csproj|solutionrelative:practice_03\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DCD425-31D9-8981-5A96-77D20ACEB9BB}|Practice_03\\Practice_03.csproj|c:\\users\\hp\\desktop\\project\\practice_03\\practice_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DCD425-31D9-8981-5A96-77D20ACEB9BB}|Practice_03\\Practice_03.csproj|solutionrelative:practice_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DCD425-31D9-8981-5A96-77D20ACEB9BB}|Practice_03\\Practice_03.csproj|c:\\users\\hp\\desktop\\project\\practice_03\\practice_03\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DCD425-31D9-8981-5A96-77D20ACEB9BB}|Practice_03\\Practice_03.csproj|solutionrelative:practice_03\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DCD425-31D9-8981-5A96-77D20ACEB9BB}|Practice_03\\Practice_03.csproj|c:\\users\\hp\\desktop\\project\\practice_03\\practice_03\\models\\viewmodels\\customervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DCD425-31D9-8981-5A96-77D20ACEB9BB}|Practice_03\\Practice_03.csproj|solutionrelative:practice_03\\models\\viewmodels\\customervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DCD425-31D9-8981-5A96-77D20ACEB9BB}|Practice_03\\Practice_03.csproj|c:\\users\\hp\\desktop\\project\\practice_03\\practice_03\\models\\dbmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DCD425-31D9-8981-5A96-77D20ACEB9BB}|Practice_03\\Practice_03.csproj|solutionrelative:practice_03\\models\\dbmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\Practice_03\\appsettings.json",
+              "RelativeDocumentMoniker": "Practice_03\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\Practice_03\\appsettings.json",
+              "RelativeToolTip": "Practice_03\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-08T13:59:56.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\Practice_03\\Program.cs",
+              "RelativeDocumentMoniker": "Practice_03\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\Practice_03\\Program.cs",
+              "RelativeToolTip": "Practice_03\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:01:40.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\Practice_03\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Practice_03\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\Practice_03\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Practice_03\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T16:07:21.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DbModels.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\Practice_03\\Models\\DbModels.cs",
+              "RelativeDocumentMoniker": "Practice_03\\Models\\DbModels.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\Practice_03\\Models\\DbModels.cs",
+              "RelativeToolTip": "Practice_03\\Models\\DbModels.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAA8wCcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T13:46:05.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerVm.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\Practice_03\\Models\\ViewModels\\CustomerVm.cs",
+              "RelativeDocumentMoniker": "Practice_03\\Models\\ViewModels\\CustomerVm.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\Practice_03\\Models\\ViewModels\\CustomerVm.cs",
+              "RelativeToolTip": "Practice_03\\Models\\ViewModels\\CustomerVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:09:44.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\Practice_03\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Practice_03\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Project\\Practice_03\\Practice_03\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Practice_03\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:11:57.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
